@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "thecalamityjoe87.arrivals",
+  "name": "Arrivals",
+  "version": "1.0.0",
+  "author": "thecalamityjoe87",
+  "license": "MIT",
+  "description": "A notification center: keeps every notification after its toast is gone, stacked by app, until you clear it",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Arrivals",
+    "description": "A bell that opens every notification you haven't cleared",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

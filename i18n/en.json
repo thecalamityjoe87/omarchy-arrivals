@@ -1,0 +1,17 @@
+{
+  "title": "Notifications",
+  "status.new": { "one": "%1 new", "other": "%1 new" },
+  "status.nothingNew": "Nothing new",
+  "status.silenced": "Silenced",
+  "empty": "No notifications",
+  "app.system": "System",
+  "more": { "one": "%1 more", "other": "%1 more" },
+  "less": "Show less",
+  "time.now": "now",
+  "time.minutes": { "one": "%1 min ago", "other": "%1 min ago" },
+  "time.yesterday": "Yesterday %1",
+  "action.clearAll": "Clear all",
+  "action.clearApp": "Clear %1",
+  "action.silence": "Silence notifications",
+  "action.unsilence": "Stop silencing notifications"
+}
